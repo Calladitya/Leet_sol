@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/Calladitya/Leet_sol/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/Calladitya/Leet_sol/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Calladitya/Leet_sol/tree/master/1137-n-th-tribonacci-number) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/Calladitya/Leet_sol/tree/master/1911-maximum-alternating-subsequence-sum) |
 ## Memoization
 |  |
 | ------- |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/Calladitya/Leet_sol/tree/master/0213-house-robber-ii) |
 | [0740-delete-and-earn](https://github.com/Calladitya/Leet_sol/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/Calladitya/Leet_sol/tree/master/0746-min-cost-climbing-stairs) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/Calladitya/Leet_sol/tree/master/1911-maximum-alternating-subsequence-sum) |
 ## Simulation
 |  |
 | ------- |

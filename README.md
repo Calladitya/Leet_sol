@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1075-project-employees-i](https://github.com/Calladitya/Leet_sol/tree/master/1075-project-employees-i) |
+| [1211-queries-quality-and-percentage](https://github.com/Calladitya/Leet_sol/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/Calladitya/Leet_sol/tree/master/1251-average-selling-price) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/Calladitya/Leet_sol/tree/master/1633-percentage-of-users-attended-a-contest) |
 ## Math

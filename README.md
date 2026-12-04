@@ -59,4 +59,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/Calladitya/Leet_sol/tree/master/0338-counting-bits) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Calladitya/Leet_sol/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Calladitya/Leet_sol/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->

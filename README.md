@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Calladitya/Leet_sol/tree/master/0014-longest-common-prefix) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Calladitya/Leet_sol/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0169-majority-element](https://github.com/Calladitya/Leet_sol/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Calladitya/Leet_sol/tree/master/0198-house-robber) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Calladitya/Leet_sol/tree/master/0014-longest-common-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Calladitya/Leet_sol/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
@@ -91,4 +93,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Calladitya/Leet_sol/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Calladitya/Leet_sol/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->

@@ -68,12 +68,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Calladitya/Leet_sol/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Calladitya/Leet_sol/tree/master/0283-move-zeroes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Calladitya/Leet_sol/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Calladitya/Leet_sol/tree/master/0014-longest-common-prefix) |
+| [0125-valid-palindrome](https://github.com/Calladitya/Leet_sol/tree/master/0125-valid-palindrome) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Calladitya/Leet_sol/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |

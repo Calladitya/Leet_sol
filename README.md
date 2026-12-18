@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Calladitya/Leet_sol/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/Calladitya/Leet_sol/tree/master/0387-first-unique-character-in-a-string) |
 | [0740-delete-and-earn](https://github.com/Calladitya/Leet_sol/tree/master/0740-delete-and-earn) |
 ## Bit Manipulation
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Calladitya/Leet_sol/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/Calladitya/Leet_sol/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Calladitya/Leet_sol/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/Calladitya/Leet_sol/tree/master/0387-first-unique-character-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Calladitya/Leet_sol/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Calladitya/Leet_sol/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/Calladitya/Leet_sol/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -103,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Calladitya/Leet_sol/tree/master/0014-longest-common-prefix) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Calladitya/Leet_sol/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->

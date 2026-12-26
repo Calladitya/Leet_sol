@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Calladitya/Leet_sol/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Calladitya/Leet_sol/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Calladitya/Leet_sol/tree/master/0070-climbing-stairs) |
+| [0120-triangle](https://github.com/Calladitya/Leet_sol/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Calladitya/Leet_sol/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/Calladitya/Leet_sol/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Calladitya/Leet_sol/tree/master/0213-house-robber-ii) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Calladitya/Leet_sol/tree/master/0014-longest-common-prefix) |
 | [0063-unique-paths-ii](https://github.com/Calladitya/Leet_sol/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Calladitya/Leet_sol/tree/master/0064-minimum-path-sum) |
+| [0120-triangle](https://github.com/Calladitya/Leet_sol/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Calladitya/Leet_sol/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0169-majority-element](https://github.com/Calladitya/Leet_sol/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Calladitya/Leet_sol/tree/master/0198-house-robber) |

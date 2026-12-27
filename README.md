@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Calladitya/Leet_sol/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/Calladitya/Leet_sol/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/Calladitya/Leet_sol/tree/master/0746-min-cost-climbing-stairs) |
+| [0931-minimum-falling-path-sum](https://github.com/Calladitya/Leet_sol/tree/master/0931-minimum-falling-path-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/Calladitya/Leet_sol/tree/master/1137-n-th-tribonacci-number) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/Calladitya/Leet_sol/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2140-solving-questions-with-brainpower](https://github.com/Calladitya/Leet_sol/tree/master/2140-solving-questions-with-brainpower) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Calladitya/Leet_sol/tree/master/0283-move-zeroes) |
 | [0740-delete-and-earn](https://github.com/Calladitya/Leet_sol/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/Calladitya/Leet_sol/tree/master/0746-min-cost-climbing-stairs) |
+| [0931-minimum-falling-path-sum](https://github.com/Calladitya/Leet_sol/tree/master/0931-minimum-falling-path-sum) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/Calladitya/Leet_sol/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2140-solving-questions-with-brainpower](https://github.com/Calladitya/Leet_sol/tree/master/2140-solving-questions-with-brainpower) |
 ## Simulation
@@ -127,4 +129,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Calladitya/Leet_sol/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Calladitya/Leet_sol/tree/master/0064-minimum-path-sum) |
+| [0931-minimum-falling-path-sum](https://github.com/Calladitya/Leet_sol/tree/master/0931-minimum-falling-path-sum) |
 <!---LeetCode Topics End-->

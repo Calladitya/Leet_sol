@@ -1,3 +1,6 @@
+//*************************************************************************************
+// recursion used 
+
 // class Solution {
 // public:
 //     bool solve(string& s, int i, int j){
@@ -25,7 +28,8 @@
 //         return s.substr(start,maxlen);
 //     }
 // };
-
+//***********************************************************************************************
+//here recursion + dp used both .
 
 class Solution {
 public:
